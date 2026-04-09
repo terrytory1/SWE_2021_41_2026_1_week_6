@@ -1,0 +1,8 @@
+for char in {a..z}
+do
+    upper_char=$(echo "$char" | tr '[:lower:]' '[:upper:]')
+
+    mv ./files/${char}* ./${char}/ 2>/dev/null
+
+    mv ./files/${upper_char}* ./${char}/ 2>/dev/null
+done
